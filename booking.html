@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Shahi Zaika | Table Booking</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header><nav class="navbar"><a class="logo" href="index.html">🍛 Shahi Zaika</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="booking.html" aria-current="page">Book a Table</a></div><button id="theme-toggle" type="button">🌙 Dark Mode</button></nav></header>
+<main><section class="page-section"><p class="eyebrow center">MEHMAAN NAWAZI, DIL SE</p><h1 class="center">Book Your Table</h1><p class="center">Planning a family dinner or a meal with friends? Send us your booking enquiry.</p>
+<form id="booking-form">
+<label for="name">Full name *</label><input id="name" name="name" type="text" required minlength="2" pattern="[A-Za-z ]{2,}" title="Enter at least two letters.">
+<label for="email">Email address *</label><input id="email" name="email" type="email" required>
+<label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" required pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter a 10-digit phone number.">
+<label for="date">Booking date *</label><input id="date" name="date" type="date" required>
+<label for="time">Preferred time *</label><input id="time" name="time" type="time" required>
+<label for="guests">Number of guests *</label><input id="guests" name="guests" type="number" min="1" max="20" value="2" required>
+<label for="occasion">Occasion</label><select id="occasion" name="occasion"><option value="family">Family meal</option><option>Birthday</option><option>Anniversary</option><option>Friends gathering</option><option>Other</option></select>
+<fieldset><legend>Seating preference *</legend><label class="inline-label"><input type="radio" name="seating" value="indoor" required> Indoor</label><label class="inline-label"><input type="radio" name="seating" value="outdoor"> Outdoor</label></fieldset>
+<label for="requests">Special requests</label><textarea id="requests" name="requests" rows="4" maxlength="500" placeholder="Tell us about your requests..."></textarea>
+<label class="inline-label"><input type="checkbox" name="updates"> Send me restaurant updates and special offers.</label>
+<button type="submit">Send Booking Enquiry</button><p id="form-message" role="status" aria-live="polite"></p>
+</form></section>
+<section class="page-section"><h2 class="center">Find Us</h2><p class="center">Sample map: replace this with your restaurant's actual address before publishing.</p><iframe title="Map of Pune, India" src="https://www.google.com/maps?q=Pune%2C%20India&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></section>
+</main><footer><p>&copy; 2026 Shahi Zaika Indian Restaurant. All rights reserved.</p><p>Authentic taste • Warm hospitality • Desi vibes</p></footer></body></html>
