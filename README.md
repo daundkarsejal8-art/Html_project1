@@ -24,3 +24,6 @@ Open `index.html` in a browser, or use the Live Server extension in Visual Studi
 
 ## Notes
 This is a front-end demo. The form does not send bookings to a server. Replace the sample map, video and any image assets with suitable real restaurant content before publishing.
+
+
+WEBSITE LINK - https://hotel-website-tau-five.vercel.app
